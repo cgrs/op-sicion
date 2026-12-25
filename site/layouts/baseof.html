@@ -14,15 +14,18 @@
     <nav class="wrap header-nav" aria-label="Principal">
       <a class="brand" href="{{ site.Home.RelPermalink }}"><span aria-hidden="true">▤</span> op-sicion</a>
       <div class="top-links">
-        <a href="{{ (site.GetPage "/guia/inicio-rapido").RelPermalink }}">Documentación</a>
-        <a href="{{ site.Params.repo }}">GitHub ↗</a>
+        <a href="{{ (site.GetPage "/guia/inicio-rapido").RelPermalink }}"><span class="nav-full">Documentación</span><span class="nav-short">Guías</span></a>
+        <a href="{{ site.Params.repo }}">GitHub<span class="external-mark" aria-hidden="true">&nbsp;↗</span></a>
       </div>
-      <fieldset class="theme-switch" data-theme-switch hidden>
-        <legend class="sr-only">Tema de color</legend>
-        <label><input class="sr-only" type="radio" name="theme" value="system" checked><span>Sistema</span></label>
-        <label><input class="sr-only" type="radio" name="theme" value="light"><span>Claro</span></label>
-        <label><input class="sr-only" type="radio" name="theme" value="dark"><span>Oscuro</span></label>
-      </fieldset>
+      <label class="theme-switch" data-theme-switch hidden>
+        <span class="sr-only">Tema de color</span>
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <select title="Tema de color">
+          <option value="system">Sistema</option>
+          <option value="light">Claro</option>
+          <option value="dark">Oscuro</option>
+        </select>
+      </label>
     </nav>
   </header>
   <div class="notice"><div class="wrap"><strong>Proyecto experimental.</strong> Por ahora, el proyecto y su documentación no han sido revisados por personas.</div></div>

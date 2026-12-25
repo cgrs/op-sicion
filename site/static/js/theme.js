@@ -16,15 +16,13 @@
   applyTheme();
 
   document.addEventListener("DOMContentLoaded", () => {
-    const selector = document.querySelector("[data-theme-switch]");
-    if (!selector) return;
+    const control = document.querySelector("[data-theme-switch]");
+    if (!control) return;
 
-    selector.querySelectorAll('input[name="theme"]').forEach((input) => {
-      input.checked = input.value === preference;
-    });
-
-    selector.addEventListener("change", (event) => {
-      preference = event.target.value;
+    const selector = control.querySelector("select");
+    selector.value = preference;
+    selector.addEventListener("change", () => {
+      preference = selector.value;
       applyTheme();
       try {
         localStorage.setItem(storageKey, preference);
@@ -32,6 +30,6 @@
         // Storage may be disabled by the browser.
       }
     });
-    selector.hidden = false;
+    control.hidden = false;
   });
 })();
