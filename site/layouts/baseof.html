@@ -17,15 +17,17 @@
         <a href="{{ (site.GetPage "/guia/inicio-rapido").RelPermalink }}"><span class="nav-full">Documentación</span><span class="nav-short">Guías</span></a>
         <a href="{{ site.Params.repo }}">GitHub<span class="external-mark" aria-hidden="true">&nbsp;↗</span></a>
       </div>
-      <label class="theme-switch" data-theme-switch hidden>
-        <span class="sr-only">Tema de color</span>
-        <span class="theme-icon" aria-hidden="true">◐</span>
-        <select title="Tema de color">
-          <option value="system">Sistema</option>
-          <option value="light">Claro</option>
-          <option value="dark">Oscuro</option>
-        </select>
-      </label>
+      <div class="theme-switch" data-theme-switch hidden>
+        <button class="theme-trigger" type="button" aria-label="Tema de color: Sistema" aria-expanded="false" aria-controls="theme-options">
+          <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+        </button>
+        <fieldset class="theme-options" id="theme-options" hidden>
+          <legend class="sr-only">Tema de color</legend>
+          <label><input class="sr-only" type="radio" name="theme" value="system" checked><span class="theme-option"><span class="theme-symbol" aria-hidden="true">◐</span>Sistema</span></label>
+          <label><input class="sr-only" type="radio" name="theme" value="light"><span class="theme-option"><span class="theme-symbol" aria-hidden="true">☀</span>Claro</span></label>
+          <label><input class="sr-only" type="radio" name="theme" value="dark"><span class="theme-option"><span class="theme-symbol" aria-hidden="true">☾</span>Oscuro</span></label>
+        </fieldset>
+      </div>
     </nav>
   </header>
   <div class="notice"><div class="wrap"><strong>Proyecto experimental.</strong> Por ahora, el proyecto y su documentación no han sido revisados por personas.</div></div>
