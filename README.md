@@ -8,6 +8,6 @@ Dos proyectos en Markdown para buscar convocatorias de oposiciones en España y 
 - [op-sicion](op-sicion/README.md) busca convocatorias por cuerpo y territorio.
 - [preparador](preparador/README.md) es opcional e independiente. Puedes usarlo directamente con las bases oficiales o con fichas que ya tengas.
 
-Inspirado en [Career Ops](https://github.com/career-ops-hq/career-ops), en particular en su organización de instrucciones y modos de trabajo en Markdown.
+Inspirado en [Career Ops](https://github.com/career-ops-hq/career-ops), [OpoTrack](https://github.com/xerchion/OpoTrack) y [OpoRitmo](https://github.com/profeenbeta/oporitmo). La [guía de fuentes y licencias](site/content/guia/fuentes-y-licencias.md) explica qué se ha adaptado y qué herramientas se revisaron.
 
 La documentación se construye con Hugo. Desde la raíz del repositorio, ejecuta `hugo server --source site` para verla en local.

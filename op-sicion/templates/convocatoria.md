@@ -14,6 +14,7 @@
 - Inscripción: {{URL oficial o pendiente}}
 - Plazo: {{apertura y cierre, o regla oficial y fecha pendiente}}
 - Estado del plazo: {{abierto, cerrado, pendiente o aún no abierto}}
+- Seguimiento personal: {{por revisar, en seguimiento o archivada}}
 - Fecha oficial de examen: {{fecha y evidencia, o pendiente}}
 - Última comprobación: {{AAAA-MM-DD}}
 
@@ -22,6 +23,12 @@
 | Fecha | Tipo | Referencia y enlace oficial | Dato, apartado o cambio confirmado |
 |---|---|---|---|
 | {{fecha}} | {{tipo}} | {{enlace}} | {{evidencia}} |
+
+## Qué comprobar antes de inscribirte
+
+| Requisito o acción | Evidencia oficial | Fecha o dato pendiente |
+|---|---|---|
+| {{titulación, requisito específico o trámite}} | {{enlace y apartado}} | {{detalle}} |
 
 ## Pendientes de comprobar
 

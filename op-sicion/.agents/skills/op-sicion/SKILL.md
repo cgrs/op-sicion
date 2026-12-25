@@ -1,6 +1,6 @@
 ---
 name: op-sicion
-description: Busca y verifica convocatorias de oposiciones en España por cuerpo y territorio, actualiza fichas locales y prepara sus referencias oficiales para preparador.
+description: Busca y verifica convocatorias de oposiciones en España, guarda filtros y seguimiento en Markdown, registra cambios oficiales y entrega fichas opcionales a preparador.
 ---
 
 # op-sicion

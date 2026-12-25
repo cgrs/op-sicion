@@ -8,9 +8,9 @@
 
 ## Bloques comunes
 
-| ID | Contenido común | Convocatorias y epígrafes de origen |
-|---|---|---|
-| {{ID}} | {{alcance}} | {{epígrafes con anexo y página o enlace}} |
+| ID | Contenido común | Convocatorias y epígrafes de origen | Encaje y evidencia |
+|---|---|---|---|
+| {{ID}} | {{alcance}} | {{epígrafes con anexo y página o enlace}} | {{completo o parcial, con los límites comprobados}} |
 
 ## Bloques específicos
 
@@ -21,5 +21,9 @@
 ## Fuentes o equivalencias pendientes
 
 {{documentos, decisiones y efecto sobre la cobertura}}
+
+## Cambios en el programa
+
+{{bloques afectados por correcciones, fecha y referencia}}
 
 ## Notas personales

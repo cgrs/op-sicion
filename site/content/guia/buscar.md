@@ -20,6 +20,8 @@ Las bases, las correcciones y el anuncio de apertura pueden publicarse por separ
 
 Las fichas quedan en `data/convocatorias/` y los informes en `data/busquedas/`. Puedes pedir una actualización por referencia o ruta. Se conserva el identificador de la ficha y su sección de notas personales.
 
+Si sueles buscar lo mismo, pide «guarda estos filtros como mi perfil». Se guardarán en `data/perfil.md` para repetirlos cuando quieras. Puedes pedir «sigue esta convocatoria» o «archiva esta ficha» y, cuando te interese, «revisa las novedades de las convocatorias que sigo». El informe separa las coincidencias nuevas, los cambios y los casos con algún dato sin confirmar. En un chat sin acceso a archivos, guarda los documentos que te devuelva y adjúntalos de nuevo la próxima vez.
+
 Si quieres hacer un plan de estudio, puedes pasar una ficha a [preparador]({{< relref "preparar.md" >}}). Es opcional y funciona por separado.
 
 Consulta las bases y la sede de inscripción para comprobar qué plazo y condiciones se aplican a tu proceso.

@@ -10,10 +10,10 @@ Puedes usar preparador directamente con un enlace a las bases oficiales, un PDF 
 
 ## Temario
 
-Cada bloque se vincula con los epígrafes del programa y el apartado, página o enlace donde aparecen. Si dos convocatorias solo comparten parte de un epígrafe, la parte común se separa de la materia específica. Por ejemplo, dos programas pueden compartir los requisitos y la eficacia del acto administrativo, y uno de ellos añadir la notificación.
+Cada bloque se vincula con los epígrafes del programa y el apartado, página o enlace donde aparecen. La comparación explica por qué un tema coincide por completo, solo en parte o queda por confirmar. Por ejemplo, dos programas pueden compartir los requisitos y la eficacia del acto administrativo, y uno de ellos añadir la notificación. Si una corrección cambia el programa, el temario indica qué bloques hay que revisar.
 
 ## Plan semanal
 
-Indica días, horas disponibles, nivel de avance y fechas de examen. Si todavía no hay fecha puedes indicar una fecha objetivo. El plan combina estudio, repaso y práctica adaptada al formato de cada prueba. Las materias que quedan fuera por falta de tiempo aparecen como pendientes.
+Indica días, horas disponibles, fechas libres y qué temas llevas estudiados. Puedes dar la fecha de examen o un objetivo. Si aún no tienes ninguno, preparador puede proponerte una primera semana. El plan distingue la primera vuelta, los repasos y la práctica para cada prueba. También te dice qué sesión puedes hacer a continuación y qué temas quedan por programar.
 
-Para replanificar, conserva `temario.md` y `plan.md`. Marca las sesiones completadas y explica qué ha cambiado en tu disponibilidad o en las fechas. Si trabajas con archivos, los documentos se guardan en `data/<nombre-del-plan>/`.
+Para replanificar, conserva `temario.md` y `plan.md`. Marca las sesiones completadas y explica si alguna quedó a medias o si te cambió la disponibilidad. Preparador redistribuye el trabajo pendiente. Si trabajas con archivos, los documentos se guardan en `data/<nombre-del-plan>/`.

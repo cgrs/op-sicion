@@ -1,6 +1,6 @@
 ---
 name: preparador
-description: Extrae programas oficiales de oposiciones, combina temas comunes y específicos y propone o actualiza planes de estudio semanales.
+description: Extrae programas oficiales de oposiciones, verifica el alcance de temas comunes y específicos y ajusta planes con vueltas de repaso y práctica según tu progreso.
 ---
 
 # preparador

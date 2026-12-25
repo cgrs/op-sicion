@@ -24,4 +24,4 @@ Una ficha Markdown lleva la referencia estable, organismo, cuerpo y turno, enlac
 
 ## Inspiración
 
-El proyecto está inspirado en [Career Ops](https://github.com/career-ops-hq/career-ops), especialmente en la organización de instrucciones y flujos Markdown para asistentes de IA. La web y sus guías se han redactado para el proceso de oposiciones en España.
+La guía de [fuentes y licencias]({{< relref "fuentes-y-licencias.md" >}}) identifica las referencias de diseño, las herramientas revisadas y la procedencia de los datos.
