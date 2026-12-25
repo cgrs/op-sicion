@@ -18,6 +18,8 @@ Las bases, las correcciones y el anuncio de apertura pueden publicarse por separ
 
 ## Fichas y actualizaciones
 
-Las fichas quedan en `data/convocatorias/` y los informes en `data/busquedas/`. Puedes pedir una actualización por referencia o ruta. Se conserva el identificador de la ficha y su sección de notas personales. Para pasarla a preparador, adjunta la ficha o indica su ruta.
+Las fichas quedan en `data/convocatorias/` y los informes en `data/busquedas/`. Puedes pedir una actualización por referencia o ruta. Se conserva el identificador de la ficha y su sección de notas personales.
+
+Si quieres hacer un plan de estudio, puedes pasar una ficha a [preparador]({{< relref "preparar.md" >}}). Es opcional y funciona por separado.
 
 Consulta las bases y la sede de inscripción para comprobar qué plazo y condiciones se aplican a tu proceso.

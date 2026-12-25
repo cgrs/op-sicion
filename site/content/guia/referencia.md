@@ -18,7 +18,7 @@ weight: 50
 - {{< archivo "preparador/modes/preparar.md" "Selección de temario" >}}, {{< archivo "preparador/modes/extraer-programa.md" "encargo de extracción" >}} y {{< archivo "preparador/modes/planificar.md" "planificación" >}}
 - {{< archivo "preparador/templates/temario.md" "Plantilla de temario" >}} y {{< archivo "preparador/templates/plan.md" "plantilla de calendario" >}}
 
-## Intercambio entre proyectos
+## Intercambio opcional entre proyectos
 
 Una ficha Markdown lleva la referencia estable, organismo, cuerpo y turno, enlaces a las bases y al anexo, publicaciones y correcciones conocidas, y fecha de examen si consta. Preparador usa esas referencias para localizar los documentos y conserva las citas de los epígrafes en su propio temario.
 

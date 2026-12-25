@@ -63,12 +63,11 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.45rem); }
 .button { border: 1px solid var(--line); border-radius: .45rem; padding: .55rem 1rem; font-weight: 650; }
 .primary { background: var(--green); border-color: var(--green); color: var(--on-green); }
 .button:hover, .card:hover { box-shadow: 0 0 0 2px var(--line); }
-.flow { padding: clamp(1.2rem, 3vw, 2rem); background: var(--pale); border: 1px solid var(--line); border-radius: 1rem; }
+.flow { display: grid; gap: .75rem; padding: clamp(1.2rem, 3vw, 2rem); background: var(--pale); border: 1px solid var(--line); border-radius: 1rem; }
 .flow-item { padding: 1rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--white); }
 .flow-item strong { display: block; font-size: 1.2rem; margin-top: .25rem; }
 .flow-item p, .card p { font-size: .94rem; color: var(--muted); margin: .25rem 0 0; }
-.tag, .handoff { color: var(--green); font: 650 .85rem ui-monospace, monospace; }
-.handoff { padding: .65rem 1rem; }
+.tag { color: var(--green); font: 650 .85rem ui-monospace, monospace; }
 .guides { padding-bottom: 3rem; }
 main.guides { padding-top: 2.5rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 236px), 1fr)); gap: .8rem; }

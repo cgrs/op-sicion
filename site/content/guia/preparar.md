@@ -1,12 +1,12 @@
 ---
 title: Preparar el estudio
-description: Selecciona el programa correcto, cruza temarios y ajusta el calendario.
+description: Herramienta opcional e independiente para seleccionar el temario y organizar el estudio.
 weight: 30
 ---
 
 ## Entradas
 
-Puedes usar fichas de op-sicion, enlaces a las bases, PDFs o el texto de un anexo. Indica el cuerpo y el turno si un documento abarca varios procesos. Aporta las correcciones que conozcas. Cuando el anexo remite a otro documento que el asistente no puede leer, la extracción queda parcial hasta que se aporte esa fuente.
+Puedes usar preparador directamente con un enlace a las bases oficiales, un PDF o el texto de un anexo. Si ya tienes fichas de op-sicion, también puedes usarlas. Indica el cuerpo y el turno si un documento abarca varios procesos. Aporta las correcciones que conozcas. Cuando el anexo remite a otro documento que el asistente no puede leer, la extracción queda parcial hasta que se aporte esa fuente.
 
 ## Temario
 

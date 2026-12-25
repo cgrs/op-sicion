@@ -9,8 +9,8 @@ weight: 40
 Copia este prompt en el asistente que quieras usar. El agente comprobará qué herramientas tiene y te ayudará a preparar el primer uso.
 
 ```text
-Ayúdame a configurar op-sicion y preparador para usar este proyecto por
-primera vez: https://github.com/cgrs/op-sicion
+Ayúdame a configurar la herramienta que necesite de este repositorio:
+https://github.com/cgrs/op-sicion
 
 Comprueba si puedes leer carpetas o adjuntos, consultar la web y guardar
 archivos. Pregúntame si quiero buscar convocatorias, preparar un plan de
@@ -21,6 +21,8 @@ Si aún no tengo los archivos, ayúdame a descargarlos o abrirlos. Si estamos
 en un chat sin acceso a la carpeta, dime qué archivos debo adjuntar o pegar
 según la guía: https://cgrs.github.io/op-sicion/guia/configuracion/#modo-chat
 Si tampoco puedes abrir esa guía, pídeme que pegue su sección «Modo chat».
+preparador es opcional e independiente. Si solo quiero buscar convocatorias,
+guíame con op-sicion. Si solo quiero estudiar, empieza con mis bases.
 
 Pídeme solo lo que falte para empezar. Para op-sicion, el cuerpo y el
 territorio que me interesan. Para preparador, las bases o fichas que quiero

@@ -6,7 +6,7 @@ Dos proyectos en Markdown para buscar convocatorias de oposiciones en España y 
 
 - [Documentación e inicio rápido](https://cgrs.github.io/op-sicion/)
 - [op-sicion](op-sicion/README.md) busca convocatorias por cuerpo y territorio.
-- [preparador](preparador/README.md) cruza programas oficiales y organiza el estudio.
+- [preparador](preparador/README.md) es opcional e independiente. Puedes usarlo directamente con las bases oficiales o con fichas que ya tengas.
 
 Inspirado en [Career Ops](https://github.com/career-ops-hq/career-ops), en particular en su organización de instrucciones y modos de trabajo en Markdown.
 

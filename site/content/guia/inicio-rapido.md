@@ -20,9 +20,11 @@ Si tu asistente ya tiene acceso a carpetas, abre la del proyecto que quieras usa
 
 Prueba cambiando el puesto y los lugares por los que te interesen. Con acceso web, el asistente consulta fuentes oficiales y prepara fichas con enlaces, plazas y plazos comprobados. Si tu chat no puede abrir páginas, adjunta los anuncios oficiales o pega su texto.
 
-## 4. Prepara el estudio
+Aquí termina la búsqueda. Puedes seguir consultando y guardando convocatorias con op-sicion por sí solo.
 
-Cuando tengas una convocatoria, guarda la ficha que te ha devuelto el chat o conserva el enlace a las bases. Puedes empezar directamente aquí si ya tienes unas bases. Usa el mismo [prompt de configuración]({{< relref "configuracion.md#prompt-de-configuracion" >}}) y di que quieres usar preparador.
+## Opcional: preparar el estudio
+
+[preparador]({{< relref "preparar.md" >}}) funciona de forma independiente. Si ya tienes las bases, puedes empezar aquí directamente. También admite las fichas que hayas guardado con op-sicion. Usa el mismo [prompt de configuración]({{< relref "configuracion.md#prompt-de-configuracion" >}}) e indica que quieres configurar solo preparador.
 
 > A partir de estas bases, dime qué temas entran y propón un plan de estudio para ocho horas semanales, de lunes a jueves. Si falta la fecha del examen, pregúntame qué fecha quiero poner como objetivo.
 
