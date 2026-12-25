@@ -8,5 +8,4 @@ disableKinds = ["taxonomy", "term", "RSS"]
 repo = "https://github.com/cgrs/op-sicion"
 
 [markup.highlight]
-noClasses = true
-style = "github"
+codeFences = false

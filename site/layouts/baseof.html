@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ .Description | default "Busca oposiciones y organiza el estudio con tu asistente de IA y archivos Markdown." }}">
   <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+  <script src="{{ "js/theme.js" | relURL }}"></script>
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 </head>
 <body>
@@ -16,6 +17,12 @@
         <a href="{{ (site.GetPage "/guia/inicio-rapido").RelPermalink }}">Documentación</a>
         <a href="{{ site.Params.repo }}">GitHub ↗</a>
       </div>
+      <fieldset class="theme-switch" data-theme-switch hidden>
+        <legend class="sr-only">Tema de color</legend>
+        <label><input class="sr-only" type="radio" name="theme" value="system" checked><span>Sistema</span></label>
+        <label><input class="sr-only" type="radio" name="theme" value="light"><span>Claro</span></label>
+        <label><input class="sr-only" type="radio" name="theme" value="dark"><span>Oscuro</span></label>
+      </fieldset>
     </nav>
   </header>
   <div class="notice"><div class="wrap"><strong>Proyecto experimental.</strong> Por ahora, el proyecto y su documentación no han sido revisados por personas.</div></div>

@@ -1,31 +1,29 @@
 ---
 title: Inicio rápido
-description: Lanza una búsqueda y convierte dos convocatorias en un plan de estudio.
+description: Empieza desde un chat de IA y encuentra convocatorias sin usar el terminal.
 weight: 10
 ---
 
-## 1. Abre el proyecto
+## 1. Descarga los archivos
 
-[Descarga el repositorio en ZIP](https://github.com/cgrs/op-sicion/archive/refs/heads/main.zip) o clónalo:
+[Descarga op-sicion y preparador en ZIP](https://github.com/cgrs/op-sicion/archive/refs/heads/main.zip). Abre el archivo de Descargas y elige «Extraer todo» o «Descomprimir». Dentro encontrarás dos carpetas. Usa `op-sicion` para buscar convocatorias o `preparador` si ya sabes qué oposición quieres preparar.
 
-```bash
-git clone https://github.com/cgrs/op-sicion.git
-```
+## 2. Abre tu chat de IA
 
-Si tu asistente puede leer carpetas, abre `op-sicion/` y pídele que lea `INICIO.md`. En Codex también puedes invocar `$op-sicion`. Si usas un chat gratuito sin acceso a la carpeta, adjunta o pega los archivos del [modo chat]({{< relref "configuracion.md#modo-chat" >}}).
+Abre el chat que utilices habitualmente, copia el [prompt de configuración]({{< relref "configuracion.md#prompt-de-configuracion" >}}) y pégalo. El asistente te dirá qué archivos necesita. Si ves un icono de clip o un botón «+», puedes adjuntarlos. Si el chat solo acepta texto, abre cada archivo con un editor de texto y pega su contenido junto con el nombre.
 
-Si prefieres que el agente te guíe, usa el [prompt de configuración]({{< relref "configuracion.md#prompt-de-configuracion" >}}).
+Si tu asistente ya tiene acceso a carpetas, abre la del proyecto que quieras usar y pídele que lea `INICIO.md`.
 
-## 2. Busca convocatorias
+## 3. Haz tu primera búsqueda
 
 > Busca convocatorias de auxiliar administrativo C2 de acceso libre en Andalucía y Galicia. Separa las de plazo abierto de las que tienen el plazo pendiente de verificar.
 
-Con acceso web, el asistente consulta las fuentes oficiales. Devuelve fichas de convocatorias y un informe con las fuentes consultadas. En un chat sin navegador puedes aportar los anuncios oficiales como archivos o texto.
+Prueba cambiando el puesto y los lugares por los que te interesen. Con acceso web, el asistente consulta fuentes oficiales y prepara fichas con enlaces, plazas y plazos comprobados. Si tu chat no puede abrir páginas, adjunta los anuncios oficiales o pega su texto.
 
-## 3. Prepara el estudio
+## 4. Prepara el estudio
 
-Abre la carpeta `preparador/` en el asistente y pídele que lea su propio `INICIO.md`. Dale una o varias fichas, sus enlaces oficiales o directamente las bases.
+Cuando tengas una convocatoria, guarda la ficha que te ha devuelto el chat o conserva el enlace a las bases. Puedes empezar directamente aquí si ya tienes unas bases. Usa el mismo [prompt de configuración]({{< relref "configuracion.md#prompt-de-configuracion" >}}) y di que quieres usar preparador.
 
-> Compara estas dos fichas, separa los temas comunes y específicos y propón un plan conjunto para ocho horas semanales, de lunes a jueves. Si falta la fecha de examen, usa el 30 de junio como fecha objetivo.
+> A partir de estas bases, dime qué temas entran y propón un plan de estudio para ocho horas semanales, de lunes a jueves. Si falta la fecha del examen, pregúntame qué fecha quiero poner como objetivo.
 
-El asistente prepara `temario.md` y `plan.md`. Guárdalos si trabajas desde un chat. Volver a adjuntar ambos permite ajustar el calendario y conservar el progreso registrado.
+El asistente prepara un temario y un plan. Si te los entrega como texto, cópialos a dos archivos llamados `temario.md` y `plan.md`. Son documentos de texto que puedes abrir con el Bloc de notas u otro editor. Puedes volver a adjuntarlos para actualizar el calendario.
