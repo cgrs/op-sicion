@@ -3,7 +3,7 @@
 Busca oposiciones a petición y guarda las convocatorias verificadas como fichas Markdown. Funciona con cualquier asistente capaz de seguir instrucciones Markdown, incluidos modelos gratuitos. La búsqueda en directo requiere acceso web.
 
 - **Con un chat normal.** Copia el mensaje para buscar del [inicio rápido](https://cgrs.github.io/op-sicion/guia/inicio-rapido/#quiero-encontrar-convocatorias) y pégalo en el chat. También puedes abrir [el mensaje en texto](../site/assets/prompts/buscar.txt). Si tu chat no puede navegar, pega el texto del anuncio oficial.
-- **Con acceso a la carpeta.** Si quieres que el asistente guarde fichas y perfiles, abre este proyecto y pídele que lea [INICIO.md](INICIO.md). En Codex también puedes invocar la skill con `$op-sicion`.
+- **Con acceso a la carpeta.** Si quieres guardar fichas y perfiles, abre este proyecto en el agente que prefieras y pídele que lea [INICIO.md](INICIO.md).
 
 > Usa op-sicion para buscar convocatorias de auxiliar administrativo C2 de acceso libre en Madrid, Andalucía y Galicia. Separa las que tengan el plazo abierto de las que estén por verificar.
 

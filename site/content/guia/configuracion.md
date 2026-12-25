@@ -16,11 +16,26 @@ Ve al [inicio rápido]({{< relref "inicio-rapido.md" >}}) y copia el mensaje de 
 
 El recorrido básico transcurre en el chat. La opción de abajo añade fichas, perfiles y planes que el asistente puede guardar y actualizar en tu carpeta.
 
+## Opciones gratuitas para empezar
+
+Si ya usas un chat que te resulta cómodo, puedes seguir con él. Estas opciones tienen una modalidad gratuita y sus funciones o límites pueden cambiar:
+
+- **ChatGPT Free.** Pega el mensaje en una conversación. La modalidad gratuita incluye búsqueda web y adjuntos con límites de uso. [Abrir ChatGPT](https://chatgpt.com/) · [Plan gratuito](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
+- **Gemini.** Puedes pegar el mensaje o adjuntar las bases cuando tengas disponible la subida de archivos. [Abrir Gemini](https://gemini.google.com/) · [Límites sin suscripción](https://support.google.com/gemini/answer/16275805?hl=es) · [Cómo adjuntar archivos](https://support.google.com/gemini/answer/14903178?hl=es)
+- **Claude Free.** Puedes abrir una conversación y activar la búsqueda web si necesitas consultar boletines. La búsqueda y las consultas de enlaces cuentan para su límite de uso. [Abrir Claude](https://claude.ai/) · [Búsqueda en el plan gratuito](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)
+
+Si llegas al límite de adjuntos, copia el apartado necesario del anuncio o del anexo y pégalo en el chat.
+
 ## Asistente con acceso a carpetas
 
 1. [Descarga el ZIP](https://github.com/cgrs/op-sicion/archive/refs/heads/main.zip) y descomprímelo.
 2. Abre en tu asistente la carpeta `op-sicion` para buscar o `preparador` para estudiar.
-3. Escribe «Lee el archivo INICIO.md de esta carpeta y guíame para empezar». Si ya usas Codex, también puedes invocar `$op-sicion` o `$preparador`.
+3. Escribe «Lee el archivo INICIO.md de esta carpeta y guíame para empezar».
+
+Puedes usar el agente que prefieras. Si buscas opciones sin suscripción:
+
+- **OpenCode.** Tiene aplicación de escritorio y terminal. Puedes elegir un modelo gratuito disponible o conectar uno local con Ollama. Las herramientas de consulta dependen del modelo y de la configuración. [OpenCode](https://opencode.ai/) · [Modelos gratuitos y locales](https://opencode.ai/docs/models/)
+- **GitHub Copilot Free en VS Code.** Si ya usas este editor, abre la carpeta y pídele que lea `INICIO.md`. El plan gratuito ofrece un cupo limitado de chat y uso de agentes. [Activar Copilot Free](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan) · [Qué incluye el plan](https://docs.github.com/en/billing/concepts/product-billing/github-copilot-licenses)
 
 Puedes consultar los [archivos y las plantillas]({{< relref "referencia.md" >}}) si quieres ver cómo funciona el proyecto por dentro.
 

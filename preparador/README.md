@@ -3,7 +3,7 @@
 Convierte las bases de una o varias oposiciones en un temario trazable y un plan de estudio semanal. Funciona con cualquier asistente capaz de seguir instrucciones Markdown, incluidos modelos gratuitos. Las operaciones disponibles dependen de si el asistente puede abrir enlaces, leer adjuntos, editar archivos o delegar.
 
 - **Con un chat normal.** Copia el mensaje para estudiar del [inicio rápido](https://cgrs.github.io/op-sicion/guia/inicio-rapido/#quiero-organizar-mi-estudio) y pégalo en el chat. También puedes abrir [el mensaje en texto](../site/assets/prompts/preparar.txt). Basta con aportar las bases y tu disponibilidad.
-- **Con acceso a la carpeta.** Si quieres que el asistente guarde y actualice tus planes, abre este proyecto y pídele que lea [INICIO.md](INICIO.md). En Codex también puedes invocar la skill con `$preparador`.
+- **Con acceso a la carpeta.** Si quieres guardar y actualizar tus planes, abre este proyecto en el agente que prefieras y pídele que lea [INICIO.md](INICIO.md).
 
 > Compara estas dos fichas de auxiliar administrativo C2, conserva las referencias de cada epígrafe y prepara un plan conjunto para ocho horas semanales de lunes a jueves.
 

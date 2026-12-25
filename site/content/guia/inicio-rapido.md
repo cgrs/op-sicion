@@ -23,4 +23,4 @@ Si el chat puede consultar internet, pídele que te muestre el enlace oficial y 
 
 Puedes seguir en el mismo chat para revisar novedades o ajustar tu plan. Si cambias de conversación, pide antes un resumen que puedas copiar a la nueva.
 
-[Ver opciones para asistentes con acceso a carpetas]({{< relref "configuracion.md#asistente-con-acceso-a-carpetas" >}}).
+[Ver opciones gratuitas]({{< relref "configuracion.md#opciones-gratuitas-para-empezar" >}}) · [Usar un agente con acceso a carpetas]({{< relref "configuracion.md#asistente-con-acceso-a-carpetas" >}}).
