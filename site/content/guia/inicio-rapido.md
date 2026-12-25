@@ -1,10 +1,16 @@
 ---
 title: Inicio rápido
-description: Lanza una búsqueda y convierte dos convocatorias en un plan de estudio.
+description: Copia el prompt, pégalo en tu asistente de IA y cambia el cuerpo o las comunidades que te interesen.
 weight: 10
 ---
 
-## 1. Abre el proyecto
+{{< prompt >}}
+Usa op-sicion para buscar convocatorias de auxiliar administrativo C2 de acceso libre en Andalucía y Galicia. Revisa las publicaciones de los últimos 30 días y las anteriores cuyo plazo pueda seguir abierto.
+Si tienes acceso a archivos o a la web, lee las instrucciones de https://github.com/cgrs/op-sicion/tree/main/op-sicion y consulta el BOE, el Punto de Acceso General y los diarios oficiales de ambas comunidades. Sigue las referencias a las bases y sus correcciones cuando corresponda. Si no puedes navegar, pídeme los anuncios oficiales o su texto.
+Devuélveme una ficha Markdown por convocatoria con organismo, territorio, plazas, referencias oficiales, enlace a las bases y plazo. Separa los plazos abiertos comprobados de los pendientes de verificar. Indica qué fuentes y fechas revisaste.
+{{< /prompt >}}
+
+## Usar los archivos del proyecto
 
 [Descarga el repositorio en ZIP](https://github.com/cgrs/op-sicion/archive/refs/heads/main.zip) o clónalo:
 
@@ -12,15 +18,9 @@ weight: 10
 git clone https://github.com/cgrs/op-sicion.git
 ```
 
-Si tu asistente puede leer carpetas, abre `op-sicion/` y pídele que lea `INICIO.md`. En Codex también puedes invocar `$op-sicion`. Si usas un chat gratuito sin acceso a la carpeta, adjunta o pega los archivos del [modo chat]({{< relref "configuracion.md#modo-chat" >}}).
+Si tu asistente puede leer carpetas, abre `op-sicion/` y pídele que lea `INICIO.md`. En Codex también puedes invocar `$op-sicion`. Para tener las mismas plantillas en un chat sin acceso a la carpeta, adjunta o pega los archivos del [modo chat]({{< relref "configuracion.md#modo-chat" >}}).
 
-## 2. Busca convocatorias
-
-> Busca convocatorias de auxiliar administrativo C2 de acceso libre en Andalucía y Galicia. Separa las de plazo abierto de las que tienen el plazo pendiente de verificar.
-
-Con acceso web, el asistente consulta las fuentes oficiales. Devuelve fichas de convocatorias y un informe con las fuentes consultadas. En un chat sin navegador puedes aportar los anuncios oficiales como archivos o texto.
-
-## 3. Prepara el estudio
+## Preparar el estudio
 
 Abre la carpeta `preparador/` en el asistente y pídele que lea su propio `INICIO.md`. Dale una o varias fichas, sus enlaces oficiales o directamente las bases.
 
