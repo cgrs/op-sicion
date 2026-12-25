@@ -8,7 +8,7 @@ weight: 60
 
 - **OpoTrack, de Sergio U. B. (MIT).** Su búsqueda por fuentes, perfiles y bandeja de seguimiento orientan el perfil opcional, los estados de ficha y el informe de cobertura de op-sicion. Aquí se implementan como instrucciones y archivos Markdown. [OpoTrack](https://github.com/xerchion/OpoTrack) · [Licencia](https://github.com/xerchion/OpoTrack/blob/main/LICENSE)
 - **OpoRitmo, de Profe en Beta (MIT).** Su calendario flexible, vueltas de repaso y propuesta para retomar el estudio orientan las sesiones pendientes, los días libres y la próxima tarea en preparador. [OpoRitmo](https://github.com/profeenbeta/oporitmo) · [Licencia](https://github.com/profeenbeta/oporitmo/blob/main/LICENSE)
-- **Career Ops, de Santiago Fernández de Valderrama (MIT).** Su estructura de skills, modos Markdown y encargos de agentes sigue siendo la referencia para la organización del proyecto. [Career Ops](https://github.com/career-ops-hq/career-ops) · [Licencia](https://github.com/career-ops-hq/career-ops/blob/main/LICENSE)
+- **Career Ops, de Santiago Fernández de Valderrama (MIT).** Su estructura de skills, modos Markdown y encargos de agentes orienta la organización del proyecto. De su inicio rápido tomamos la idea de guiar a la persona con preguntas cuando va a realizar su primera tarea. [Career Ops](https://github.com/career-ops-hq/career-ops) · [Inicio rápido de Career Ops](https://career-ops.org/docs) · [Licencia](https://github.com/career-ops-hq/career-ops/blob/main/LICENSE)
 
 Estas adaptaciones consisten en instrucciones y plantillas escritas para este proyecto. Los enlaces acreditan las ideas. El repositorio no incluye código, diseños, catálogos, etiquetados o materiales de estudio de esos proyectos.
 

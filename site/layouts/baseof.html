@@ -6,6 +6,7 @@
   <meta name="description" content="{{ .Description | default "Busca oposiciones y organiza el estudio con tu asistente de IA y archivos Markdown." }}">
   <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
   <script src="{{ "js/theme.js" | relURL }}"></script>
+  {{ if .Params.chat_messages }}<script src="{{ "js/chat-message.js" | relURL }}" defer></script>{{ end }}
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 </head>
 <body>

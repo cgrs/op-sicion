@@ -1,65 +1,28 @@
 ---
 title: Configuración
-description: Elige un asistente, configura el alcance de cada búsqueda y decide cómo guardar los resultados.
+description: Usa el proyecto en tu chat habitual o abre sus archivos en un asistente con acceso a carpetas.
 weight: 40
 ---
 
-## Prompt de configuración {#prompt-de-configuracion}
+## Mensajes para empezar {#prompt-de-configuracion}
 
-Copia este prompt en el asistente que quieras usar. El agente comprobará qué herramientas tiene y te ayudará a preparar el primer uso.
-
-```text
-Ayúdame a configurar la herramienta que necesite de este repositorio:
-https://github.com/cgrs/op-sicion
-
-Comprueba si puedes leer carpetas o adjuntos, consultar la web y guardar
-archivos. Pregúntame si quiero buscar convocatorias, preparar un plan de
-estudio o hacer las dos cosas. Si ya puedes deducirlo, pasa al siguiente paso.
-
-Si puedes acceder al proyecto, lee INICIO.md en la carpeta correspondiente.
-Si aún no tengo los archivos, ayúdame a descargarlos o abrirlos. Si estamos
-en un chat sin acceso a la carpeta, dime qué archivos debo adjuntar o pegar
-según la guía: https://cgrs.github.io/op-sicion/guia/configuracion/#modo-chat
-Si tampoco puedes abrir esa guía, pídeme que pegue su sección «Modo chat».
-preparador es opcional e independiente. Si solo quiero buscar convocatorias,
-guíame con op-sicion. Si solo quiero estudiar, empieza con mis bases.
-
-Pídeme solo lo que falte para empezar. Para op-sicion, el cuerpo y el
-territorio que me interesan. Para preparador, las bases o fichas que quiero
-usar y mi disponibilidad. Si no puedes navegar, pídeme el texto o los
-documentos oficiales. Si no puedes guardar archivos, dime cómo guardar el
-Markdown que me devuelvas.
-
-Cuando esté todo listo, dame una primera petición concreta que pueda usar.
-No necesitas instalar paquetes, configurar claves API ni usar Codex.
-```
+Ve al [inicio rápido]({{< relref "inicio-rapido.md" >}}) y copia el mensaje de la tarea que quieras hacer. Cada mensaje incluye sus instrucciones. Puedes usarlo en una conversación normal, con un chat gratuito o de pago.
 
 ## Modo chat
 
-Empieza por los archivos del proyecto que quieras usar. Puedes adjuntar archivos desde tu carpeta Descargas, después de extraer el ZIP, o abrir los enlaces «Markdown» de abajo y copiar el texto al chat. Markdown es texto con formato sencillo. Los archivos terminan en `.md`.
+- **Si tu chat puede buscar en internet**, puede consultar los boletines y comprobar los enlaces oficiales.
+- **Si tu chat solo recibe texto**, abre el anuncio o las bases que te indique y copia el apartado necesario. Si tienes opción de adjuntar, también puedes subir el PDF oficial.
+- **Si quieres continuar otro día**, sigue en la misma conversación. Para cambiar de chat, pide un resumen y pégalo en el nuevo.
 
-**Para buscar** adjunta o pega:
-
-- {{< archivo "op-sicion/INICIO.md" "Entrada de op-sicion" true >}}
-- {{< archivo "op-sicion/modes/buscar.md" "Modo de búsqueda" true >}}
-- {{< archivo "op-sicion/modes/consultar-fuentes.md" "Consulta de fuentes" true >}}
-- {{< archivo "op-sicion/templates/convocatoria.md" "Plantilla de convocatoria" true >}} y {{< archivo "op-sicion/templates/busqueda.md" "plantilla de informe" true >}}
-
-**Para preparar** adjunta o pega:
-
-- {{< archivo "preparador/INICIO.md" "Entrada de preparador" true >}}
-- {{< archivo "preparador/modes/preparar.md" "Preparación" true >}}, {{< archivo "preparador/modes/extraer-programa.md" "extracción" true >}} y {{< archivo "preparador/modes/planificar.md" "planificación" true >}}
-- {{< archivo "preparador/templates/temario.md" "Plantilla de temario" true >}} y {{< archivo "preparador/templates/plan.md" "plantilla de plan" true >}}
-
-Pide que te devuelva cada resultado como un bloque Markdown con nombre de archivo. Guarda los resultados en tu equipo para reutilizarlos. Si el chat carece de navegador, adjunta los documentos oficiales o pega su texto. Las fuentes que queden por consultar se reflejan en el informe.
+El recorrido básico transcurre en el chat. La opción de abajo añade fichas, perfiles y planes que el asistente puede guardar y actualizar en tu carpeta.
 
 ## Asistente con acceso a carpetas
 
-Abre la carpeta del proyecto que quieras usar e indica que lea `INICIO.md`. Si ya usas Codex, también puedes invocarlo con `$op-sicion` o `$preparador`. Si prefieres descargar los archivos con Git, ejecuta:
+1. [Descarga el ZIP](https://github.com/cgrs/op-sicion/archive/refs/heads/main.zip) y descomprímelo.
+2. Abre en tu asistente la carpeta `op-sicion` para buscar o `preparador` para estudiar.
+3. Escribe «Lee el archivo INICIO.md de esta carpeta y guíame para empezar». Si ya usas Codex, también puedes invocar `$op-sicion` o `$preparador`.
 
-```bash
-git clone https://github.com/cgrs/op-sicion.git
-```
+Puedes consultar los [archivos y las plantillas]({{< relref "referencia.md" >}}) si quieres ver cómo funciona el proyecto por dentro.
 
 ## Subagentes
 

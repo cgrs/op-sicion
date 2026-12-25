@@ -4,7 +4,7 @@ Dos proyectos en Markdown para buscar convocatorias de oposiciones en España y 
 
 **Estado experimental. Este proyecto y su documentación aún no han sido revisados por personas.**
 
-- [Documentación e inicio rápido](https://cgrs.github.io/op-sicion/)
+- [Inicio rápido desde un chat](https://cgrs.github.io/op-sicion/guia/inicio-rapido/). Copia un mensaje y pégalo en tu conversación de IA.
 - [op-sicion](op-sicion/README.md) busca convocatorias por cuerpo y territorio.
 - [preparador](preparador/README.md) es opcional e independiente. Puedes usarlo directamente con las bases oficiales o con fichas que ya tengas.
 

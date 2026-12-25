@@ -1,0 +1,15 @@
+{{- $kind := .Get 0 -}}
+{{- $message := resources.Get (printf "prompts/%s.txt" $kind) -}}
+{{- if not $message -}}
+  {{- errorf "No hay mensaje de chat para %q" $kind -}}
+{{- end -}}
+<div class="chat-message" data-chat-message>
+  <div class="chat-message-actions">
+    <button class="button primary" type="button" data-copy-message hidden>{{ .Get 1 }}</button>
+    <span class="chat-message-status" role="status" data-copy-status></span>
+  </div>
+  <details>
+    <summary>Ver mensaje</summary>
+    <pre tabindex="0" data-message-text>{{ strings.TrimSpace $message.Content }}</pre>
+  </details>
+</div>

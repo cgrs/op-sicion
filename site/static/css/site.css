@@ -87,6 +87,15 @@ main.guides { padding-top: 2.5rem; }
 .prose code { padding: .08em .25em; border-radius: .25rem; background: var(--pale); font-size: .9em; }
 .prose pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .prose pre code { padding: 0; background: none; }
+.chat-message { display: grid; gap: .55rem; margin-block: 1rem 1.5rem; }
+.chat-message-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.chat-message button { min-height: 44px; font: inherit; font-weight: 650; cursor: pointer; }
+.chat-message button[hidden] { display: none; }
+.chat-message-status { color: var(--muted); font-size: .9rem; }
+.chat-message summary { width: fit-content; color: var(--green); cursor: pointer; text-underline-offset: .2em; }
+.chat-message summary:hover { text-decoration: underline; }
+.chat-message :is(summary, pre, button):focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.chat-message pre { font: inherit; font-size: .94rem; }
 .footer { justify-content: space-between; flex-wrap: wrap; padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
 @media (max-width: 740px) {
   .wrap { width: calc(100% - 32px); }
