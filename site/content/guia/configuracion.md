@@ -6,7 +6,7 @@ weight: 40
 
 ## Mensajes para empezar {#prompt-de-configuracion}
 
-Ve al [inicio rápido]({{< relref "inicio-rapido.md" >}}) y copia el mensaje de la tarea que quieras hacer. Cada mensaje incluye sus instrucciones. Puedes usarlo en una conversación normal, con un chat gratuito o de pago.
+Ve al [inicio rápido]({{< relref "inicio-rapido.md" >}}) y copia el mensaje de la tarea que quieras hacer. El mensaje apunta a las instrucciones públicas de [op-sicion](https://github.com/cgrs/op-sicion/blob/main/op-sicion/.agents/skills/op-sicion/SKILL.md) o [preparador](https://github.com/cgrs/op-sicion/blob/main/preparador/.agents/skills/preparador/SKILL.md) para que el chat pueda consultarlas. Si el chat no puede abrir enlaces, el propio mensaje le indica cómo seguir.
 
 ## Modo chat
 
