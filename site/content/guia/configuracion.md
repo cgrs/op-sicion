@@ -4,6 +4,34 @@ description: Elige un asistente, configura el alcance de cada búsqueda y decide
 weight: 40
 ---
 
+## Prompt de configuración {#prompt-de-configuracion}
+
+Copia este prompt en el asistente que quieras usar. El agente comprobará qué herramientas tiene y te ayudará a preparar el primer uso.
+
+```text
+Ayúdame a configurar op-sicion y preparador para usar este proyecto por
+primera vez: https://github.com/cgrs/op-sicion
+
+Comprueba si puedes leer carpetas o adjuntos, consultar la web y guardar
+archivos. Pregúntame si quiero buscar convocatorias, preparar un plan de
+estudio o hacer las dos cosas. Si ya puedes deducirlo, pasa al siguiente paso.
+
+Si puedes acceder al proyecto, lee INICIO.md en la carpeta correspondiente.
+Si aún no tengo los archivos, ayúdame a descargarlos o abrirlos. Si estamos
+en un chat sin acceso a la carpeta, dime qué archivos debo adjuntar o pegar
+según la guía: https://cgrs.github.io/op-sicion/guia/configuracion/#modo-chat
+Si tampoco puedes abrir esa guía, pídeme que pegue su sección «Modo chat».
+
+Pídeme solo lo que falte para empezar. Para op-sicion, el cuerpo y el
+territorio que me interesan. Para preparador, las bases o fichas que quiero
+usar y mi disponibilidad. Si no puedes navegar, pídeme el texto o los
+documentos oficiales. Si no puedes guardar archivos, dime cómo guardar el
+Markdown que me devuelvas.
+
+Cuando esté todo listo, dame una primera petición concreta que pueda usar.
+No necesitas instalar paquetes, configurar claves API ni usar Codex.
+```
+
 ## Asistente con acceso a archivos
 
 Abre la carpeta del proyecto que quieras usar e indica que lea `INICIO.md`. Las instrucciones y plantillas están en el repositorio. La skill de Codex es un acceso opcional a esas mismas instrucciones. Puedes usar otros asistentes que lean Markdown y, para buscar en directo, que tengan acceso web.

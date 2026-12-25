@@ -14,6 +14,8 @@ git clone https://github.com/cgrs/op-sicion.git
 
 Si tu asistente puede leer carpetas, abre `op-sicion/` y pídele que lea `INICIO.md`. En Codex también puedes invocar `$op-sicion`. Si usas un chat gratuito sin acceso a la carpeta, adjunta o pega los archivos del [modo chat]({{< relref "configuracion.md#modo-chat" >}}).
 
+Si prefieres que el agente te guíe, usa el [prompt de configuración]({{< relref "configuracion.md#prompt-de-configuracion" >}}).
+
 ## 2. Busca convocatorias
 
 > Busca convocatorias de auxiliar administrativo C2 de acceso libre en Andalucía y Galicia. Separa las de plazo abierto de las que tienen el plazo pendiente de verificar.
