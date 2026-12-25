@@ -1,0 +1,11 @@
+{{ define "main" }}
+<main id="contenido" class="wrap guides">
+  <h1>{{ .Title }}</h1>
+  <p class="intro">{{ .Description }}</p>
+  <div class="cards">
+    {{ range .RegularPages.ByWeight }}
+    <a class="card" href="{{ .RelPermalink }}"><strong>{{ .Title }} <span aria-hidden="true">↗</span></strong><p>{{ .Description }}</p></a>
+    {{ end }}
+  </div>
+</main>
+{{ end }}

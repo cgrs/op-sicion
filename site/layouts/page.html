@@ -1,0 +1,15 @@
+{{ define "main" }}
+<main id="contenido" class="wrap docs">
+  <nav class="side" aria-label="Guías">
+    {{ $active := . }}
+    {{ range (site.GetPage "/guia").RegularPages.ByWeight }}
+    <a href="{{ .RelPermalink }}"{{ if eq . $active }} aria-current="page"{{ end }}>{{ .Title }}</a>
+    {{ end }}
+  </nav>
+  <article class="prose">
+    <h1>{{ .Title }}</h1>
+    <p class="intro">{{ .Description }}</p>
+    {{ .Content }}
+  </article>
+</main>
+{{ end }}

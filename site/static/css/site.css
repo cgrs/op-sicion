@@ -1,0 +1,66 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f6f0;
+  --white: #fffef9;
+  --text: #192923;
+  --muted: #52635a;
+  --line: #d6ddd0;
+  --green: #165440;
+  --pale: #e4eee2;
+  font: 16px/1.6 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--text); }
+a { color: var(--green); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #956217; outline-offset: 4px; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: -5rem; background: var(--white); padding: .5rem; }
+.skip:focus { top: .5rem; z-index: 1; }
+.top { background: var(--white); border-bottom: 1px solid var(--line); }
+.header-nav, .top-links, .footer { display: flex; align-items: center; gap: 1.4rem; }
+.header-nav { justify-content: space-between; min-height: 66px; }
+.header-nav a, .side a, .button, .card { text-decoration: none; }
+.brand { color: var(--text); font: 700 1rem ui-monospace, monospace; white-space: nowrap; }
+.brand span { color: var(--green); margin-right: .25rem; }
+.top-links { font-size: .9rem; }
+.notice { background: #f8edcd; color: #513a13; padding: .65rem 0; font-size: .86rem; }
+.hero { display: grid; grid-template-columns: 1.45fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding: clamp(3rem, 8vw, 7rem) 0; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.08; letter-spacing: -.035em; }
+h1 { margin: 0 0 1.2rem; font-size: clamp(2.5rem, 6.1vw, 5rem); font-weight: 500; }
+h1 em { color: var(--green); font-weight: inherit; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.45rem); }
+.intro { color: var(--muted); font-size: 1.15rem; max-width: 46ch; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.button { border: 1px solid var(--line); border-radius: .45rem; padding: .55rem 1rem; font-weight: 650; }
+.primary { background: var(--green); border-color: var(--green); color: white; }
+.button:hover, .card:hover { box-shadow: 0 0 0 2px var(--line); }
+.flow { padding: clamp(1.2rem, 3vw, 2rem); background: var(--pale); border: 1px solid var(--line); border-radius: 1rem; }
+.flow-item { padding: 1rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--white); }
+.flow-item strong { display: block; font-size: 1.2rem; margin-top: .25rem; }
+.flow-item p, .card p { font-size: .94rem; color: var(--muted); margin: .25rem 0 0; }
+.tag, .handoff { color: var(--green); font: 650 .85rem ui-monospace, monospace; }
+.handoff { padding: .65rem 1rem; }
+.guides { padding-bottom: 4rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 236px), 1fr)); gap: .8rem; }
+.card { border: 1px solid var(--line); border-radius: .55rem; padding: 1rem 1.2rem; background: var(--white); }
+.card strong { display: flex; justify-content: space-between; gap: .5rem; }
+.docs { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: clamp(1.5rem, 6vw, 5rem); padding-block: 3.5rem; }
+.side { align-self: start; display: grid; gap: .25rem; }
+.side a { padding: .35rem .65rem; border-radius: .35rem; }
+.side a:hover, .side a[aria-current] { background: var(--pale); }
+.side a[aria-current] { font-weight: bold; }
+.prose { width: min(100%, 740px); }
+.prose h1 { font-size: clamp(2.4rem, 5vw, 4rem); }
+.prose h2 { margin-top: 2rem; }
+.prose pre, .prose blockquote { margin-inline: 0; padding: .9rem 1rem; background: var(--white); border: 1px solid var(--line); border-radius: .45rem; overflow: auto; }
+.prose blockquote { border-inline-start: 4px solid var(--green); }
+.prose blockquote p { margin: 0; }
+.prose code { overflow-wrap: anywhere; }
+.prose pre code { overflow-wrap: normal; }
+.footer { justify-content: space-between; flex-wrap: wrap; padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+@media (max-width: 740px) {
+  .wrap { width: calc(100% - 32px); }
+  .hero, .docs { grid-template-columns: 1fr; }
+  .side { display: flex; flex-wrap: wrap; gap: .25rem; }
+  .side a { border: 1px solid var(--line); font-size: .85rem; }
+}

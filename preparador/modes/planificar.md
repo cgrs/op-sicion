@@ -1,0 +1,8 @@
+# Proponer o actualizar el plan semanal
+
+Lee `templates/plan.md`, el temario seleccionado y el plan anterior si existe. Usa los días disponibles, horas por día o semana, nivel de avance y temas ya estudiados que indique la persona. Pregunta en un solo mensaje por los datos que falten. Si las horas se expresan como total semanal, repártelas entre los días indicados. Si no hay fecha oficial verificada ni fecha de examen aportada, pide una fecha objetivo para esa convocatoria. Conserva la procedencia de la fecha y los plazos distintos cuando haya varios exámenes.
+
+1. Empieza en la fecha acordada o hoy. Cuenta únicamente los días de estudio disponibles hasta cada examen u objetivo. Reduce el presupuesto de la primera y última semana cuando corresponda.
+2. Estima la dedicación por bloque según extensión, experiencia y formato de prueba. Indica los supuestos. Distribuye estudio, repaso y práctica desde el principio. Programa primero el trabajo que vence antes. Estudia los bloques comunes una vez y añade la práctica específica que exija cada prueba. Incluye simulacros cuando haya capacidad y formato suficientes.
+3. Comprueba que cada semana respeta la disponibilidad y que cada actividad calendarizada termina antes de su prueba. Muestra los bloques sin cubrir y las causas, incluidos documentos pendientes o tiempo insuficiente. Si hay un examen ya pasado, solicita una nueva fecha objetivo antes de programar para ese proceso.
+4. Guarda el plan junto al temario como `plan.md`. Al replanificar, conserva las sesiones completadas, su fecha y las notas personales. Aplaza o redistribuye sesiones pendientes según la nueva disponibilidad. Si cambió el contenido de un bloque ya completado, incorpora solo el trabajo adicional identificado.

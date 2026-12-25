@@ -1,0 +1,5 @@
+{{- $path := .Get 0 -}}
+<a href="{{ printf "%s/blob/main/%s" site.Params.repo $path }}">{{ .Get 1 | default $path }}</a>
+{{- if .Get 2 }}
+  · <a href="{{ printf "https://raw.githubusercontent.com/cgrs/op-sicion/main/%s" $path }}">Markdown</a>
+{{- end -}}
