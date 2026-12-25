@@ -57,10 +57,6 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.45rem); }
 .prose blockquote p { margin: 0; }
 .prose code { overflow-wrap: anywhere; }
 .prose pre code { overflow-wrap: normal; }
-.prose .prompt-text { white-space: pre-wrap; overflow-wrap: anywhere; }
-.prompt-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
-.prompt-controls button { font: inherit; font-weight: 650; cursor: pointer; }
-.prompt-controls [role="status"] { color: var(--muted); font-size: .9rem; }
 .footer { justify-content: space-between; flex-wrap: wrap; padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
 @media (max-width: 740px) {
   .wrap { width: calc(100% - 32px); }
