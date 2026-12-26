@@ -11,3 +11,5 @@ Dos proyectos en Markdown para buscar convocatorias de oposiciones en España y 
 Inspirado en [Career Ops](https://github.com/career-ops-hq/career-ops), [OpoTrack](https://github.com/xerchion/OpoTrack) y [OpoRitmo](https://github.com/profeenbeta/oporitmo). La [guía de fuentes y licencias](site/content/guia/fuentes-y-licencias.md) explica qué se ha adaptado y qué herramientas se revisaron.
 
 La documentación se construye con Hugo. Desde la raíz del repositorio, ejecuta `hugo server --source site` para verla en local.
+
+Para contribuir o continuar desde un entorno en la nube, consulta las [reglas de trabajo](AGENTS.md) y la [arquitectura](ARCHITECTURE.md).
