@@ -17,6 +17,7 @@ weight: 50
 - {{< archivo "preparador/INICIO.md" "Entrada para asistentes" >}} y {{< archivo "preparador/.agents/skills/preparador/SKILL.md" "skill opcional" >}}
 - {{< archivo "preparador/modes/preparar.md" "Selección de temario" >}}, {{< archivo "preparador/modes/extraer-programa.md" "encargo de extracción" >}} y {{< archivo "preparador/modes/planificar.md" "planificación" >}}
 - {{< archivo "preparador/templates/temario.md" "Plantilla de temario" >}} y {{< archivo "preparador/templates/plan.md" "plantilla de calendario" >}}
+- {{< archivo "preparador/modes/material.md" "Flujo de materiales de estudio" >}} y {{< archivo "preparador/contracts/materiales.md" "contrato de archivos y estados" >}}
 
 ## Intercambio opcional entre proyectos
 

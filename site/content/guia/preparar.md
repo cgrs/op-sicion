@@ -17,3 +17,5 @@ Cada bloque se vincula con los epígrafes del programa y el apartado, página o 
 Indica días, horas disponibles, fechas libres y qué temas llevas estudiados. Puedes dar la fecha de examen o un objetivo. Si aún no tienes ninguno, preparador puede proponerte una primera semana. El plan distingue la primera vuelta, los repasos y la práctica para cada prueba. También te dice qué sesión puedes hacer a continuación y qué temas quedan por programar.
 
 Para replanificar, conserva `temario.md` y `plan.md`. Marca las sesiones completadas y explica si alguna quedó a medias o si te cambió la disponibilidad. Preparador redistribuye el trabajo pendiente. Si trabajas con archivos, los documentos se guardan en `data/<nombre-del-plan>/`.
+
+Si quieres apuntes y preguntas para un bloque del programa, puedes [generar material de estudio]({{< relref "materiales.md" >}}). Cuando incorporas ese material al calendario, cada tarea indica qué versión y unidades están disponibles para estudiar o practicar.

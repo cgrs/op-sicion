@@ -16,6 +16,7 @@ Las skills contienen enlaces absolutos para los chats que pueden leer archivos p
 
 - **op-sicion.** La sesión principal resuelve los filtros de la petición y, si se solicita, los del perfil guardado. Reparte las consultas por fuentes o territorio, comprueba las publicaciones y reúne las que pertenecen al mismo proceso. Guarda las fichas en `op-sicion/data/convocatorias/`, los informes de cobertura en `op-sicion/data/busquedas/` y el perfil opcional en `op-sicion/data/perfil.md`.
 - **preparador.** Cada encargo de extracción toma las bases y sus correcciones para registrar los epígrafes y el formato de la prueba con su procedencia. La sesión principal reúne los bloques comunes y específicos y planifica según disponibilidad y fechas. Guarda `temario.md` y `plan.md` en la carpeta del plan bajo `preparador/data/`.
+- **Materiales de estudio.** El modo opcional de preparador trabaja por bloque del programa. La sesión principal documenta fuentes y lagunas, desarrolla las unidades, revisa el respaldo y deriva práctica de las unidades elegibles. Los resultados y el punto de reanudación se guardan en `materiales/` dentro de la carpeta del plan, o se devuelven como Markdown.
 - **Intercambio opcional.** Una ficha de op-sicion enlaza a las bases, el anexo y las correcciones conocidas. preparador acepta esa ficha para localizar el programa. También acepta directamente las bases, un PDF o el texto del anexo.
 - **Delegación.** Las sesiones compatibles pueden lanzar hasta tres encargos independientes a la vez. Cada trabajador devuelve hallazgos de solo lectura y la sesión principal los valida y escribe. Los modos describen el mismo trabajo para una ejecución secuencial.
 
@@ -23,7 +24,7 @@ Los archivos de `data/` pertenecen a la persona y quedan fuera del repositorio. 
 
 ## Web y publicación
 
-- `site/content/guia/` contiene las guías. `site/assets/prompts/` contiene los dos mensajes listos para pegar. El shortcode `mensaje-chat` los muestra y permite copiarlos íntegros.
+- `site/content/guia/` contiene las guías. `site/assets/prompts/` contiene los mensajes listos para pegar. El shortcode `mensaje-chat` los muestra y permite copiarlos íntegros.
 - `site/layouts/` contiene las plantillas. `site/static/` contiene los estilos y el JavaScript para copiar mensajes y seleccionar el tema. El tema por defecto sigue el sistema. La preferencia explícita se guarda en el navegador.
 - El [workflow de Pages](.github/workflows/pages.yml) fija la versión de Hugo, compila en un ejecutor Ubuntu y publica el resultado con GitHub Actions. Se ejecuta al actualizar `main` si cambian `site/**` o el propio workflow. También admite ejecución manual. El artefacto `site/public/` se genera en la compilación y queda fuera de Git.
 
