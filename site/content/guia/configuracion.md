@@ -39,6 +39,10 @@ Puedes usar el agente que prefieras. Si buscas opciones sin suscripción:
 
 Puedes consultar los [archivos y las plantillas]({{< relref "referencia.md" >}}) si quieres ver cómo funciona el proyecto por dentro.
 
+### Actualizar una copia local
+
+El asistente comprueba la versión cuando lee `INICIO.md` y te indica cómo actualizar según el estado de la carpeta. Si la descargaste como ZIP, descomprime el ZIP nuevo en otra carpeta y conserva tus archivos de `data/`. Las instrucciones cubren también clones Git, ramas con cambios y comprobaciones sin conexión. {{< archivo "ACTUALIZAR.md" "Ver instrucciones de actualización" >}}.
+
 ## Subagentes
 
 Si el asistente permite delegar, op-sicion puede repartir las fuentes por territorio y preparador puede encargar a cada subagente la extracción de una convocatoria. Se lanzan hasta tres a la vez. Solo la sesión principal consolida y escribe los archivos. Puedes pedir «hazlo en secuencial» para usar la misma pauta sin delegación. Los asistentes que carecen de esta función siguen el modo secuencial.
