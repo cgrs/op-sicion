@@ -15,3 +15,11 @@ La documentación se construye con Hugo. Desde la raíz del repositorio, ejecuta
 Si trabajas desde una carpeta local, consulta [cómo comprobar y actualizar tu copia](ACTUALIZAR.md).
 
 Para contribuir o continuar desde un entorno en la nube, consulta las [reglas de trabajo](AGENTS.md) y la [arquitectura](ARCHITECTURE.md).
+
+## Licencia
+
+El código, las instrucciones para asistentes, las plantillas y la documentación originales del repositorio se distribuyen bajo la Licencia Pública General de GNU, versión 3 o cualquier versión posterior (`GPL-3.0-or-later`). El texto íntegro figura en [LICENSE](LICENSE).
+
+Los textos oficiales y demás materiales de terceros conservan las condiciones que les correspondan. Consulta la [guía de fuentes y licencias](site/content/guia/fuentes-y-licencias.md).
+
+Usar las herramientas para generar apuntes, fichas o planes no somete por sí solo esos resultados a la GPL.
